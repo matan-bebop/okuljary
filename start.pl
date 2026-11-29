@@ -1,6 +1,6 @@
 :- dynamic в/2.
 
-file_search_path(pryhoda, "../pryhoda/pryhoda/").
+file_search_path(pryhoda, "../pryhoda/").
 
 % Спершу Пригода має визначити макроси й найперші варіанти деяких предикатів
 % Зокрема, тут завантажуються всі файли init.*.pl.
